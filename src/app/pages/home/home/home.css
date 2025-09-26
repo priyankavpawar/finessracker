@@ -1,0 +1,67 @@
+/* home.component.css */
+
+/* Center container and limit width */
+.container {
+    max-width: 600px; /* slightly narrower for better focus */
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9; /* subtle background */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  /* Form group spacing */
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  /* Labels styling */
+  label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+  }
+  
+  /* Input styling */
+  input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  
+  input[type="number"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+  }
+  
+  /* BMI result styling */
+  p {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 30px;
+    color: #007bff;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 767px) {
+    .container {
+      padding: 15px;
+      margin: 20px auto;
+    }
+  
+    input[type="number"] {
+      font-size: 14px;
+      padding: 10px;
+    }
+  
+    p {
+      font-size: 18px;
+    }
+  }
+  
